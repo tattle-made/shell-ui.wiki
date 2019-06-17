@@ -1,3 +1,9 @@
 # Post
 
 Post refers to data in any form that could come from Whatsapp. It could be text, images, gif, video, urls and an acceptable combination of them. Ideally we'd like to think of them as the atomic units of Tattle. That is we should be able to store Posts and Search by Posts. 
+
+# Tattle
+In the context of software, when we say something is sent to Tattle, we mean it is uploaded to our backend server. Most scrapers and apps we build will talk directly to this server. It is only after a file has shown up on our server that we begin processing it through ML or manual tagging.
+
+# Nakkal
+Nakkal refers to a Tattle web service that is used to index and search Posts.
