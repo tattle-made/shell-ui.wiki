@@ -8,5 +8,8 @@ In the context of software, when we say something is sent to Tattle, we mean it 
 # Nakkal
 Nakkal refers to a Tattle web service that is used to index and search Posts.
 
+# Labelling
+Labelling is the process of adding metadata to a Post. This could either be an automated or a manual process. 
+
 # Indexing
 Indexing referes to transforming a Post into a simplified representation that is easy to store and retrieve. When we say that a Post is indexed in Nakkal, if that Post consists of an Image, we might run it through multiple processes like - extracting any text out of the image, calculate the hash score of the image etc and store those metadata in a db. Some of these transformations can also be manual, for instance having people annotate some of the data in Tattle before indexing it in Nakkal.
