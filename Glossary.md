@@ -19,3 +19,6 @@ This refers to the process of modifying the labels of an existing Post. This cou
 
 # Team
 Team is an organizational structure within Shell. It is basically a way to combine a group of Users under a shared purpose. It could be used to represent an actual Team of fact checkers who would like to use our service or any group of individuals who'd like to work as a unit together.
+
+# Role
+Is a way to capture group of tasks a user is allowed to perform within Shell. As of now shell users can have the following roles - Super Administrator, Administrator, Editor, Author, Contributor, Subscriber
