@@ -48,3 +48,6 @@ user: {
 ```
 
 using the various functions in the capabilities file, we should be able to hide or disable various UI elements.
+
+I have taken inspiration liberally with Wordpress on this. Feel free to read up on this if you wish
+more here [wordpress doc](https://wordpress.org/support/article/roles-and-capabilities/)
