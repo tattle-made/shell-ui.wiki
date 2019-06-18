@@ -1,0 +1,1 @@
+[Glossary](https://github.com/tattle-made/shell/wiki/Glossary)
